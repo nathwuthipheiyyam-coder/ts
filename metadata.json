@@ -1,0 +1,7 @@
+{
+  "name": "School Facilities Management Assistant",
+  "description": "An AI-powered school facility maintenance reporting system that categorizes, prioritizes, and summarizes repair requests for easy management and export to Google Sheets.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
